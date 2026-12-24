@@ -40,17 +40,21 @@ func writeA4PDF(_ data: Data, to outputURL: URL) throws {
     context.closePDF()
 }
 
-guard CommandLine.arguments.count == 2,
+let isSurpriseVersion = CommandLine.arguments.count == 3 && CommandLine.arguments[2] == "--sorpresa"
+
+guard (CommandLine.arguments.count == 2 || isSurpriseVersion),
       let siteURL = URL(string: CommandLine.arguments[1]),
       ["http", "https"].contains(siteURL.scheme?.lowercased() ?? ""),
       siteURL.host != nil else {
-    fail("Uso: swift scripts/generar-pdf.swift https://tu-url-publica")
+    fail("Uso: swift scripts/generar-pdf.swift https://tu-url-publica [--sorpresa]")
 }
 
 let project = URL(fileURLWithPath: FileManager.default.currentDirectoryPath)
-let htmlURL = project.appendingPathComponent("print.html")
+let templateName = isSurpriseVersion ? "print-sorpresa.html" : "print.html"
+let outputName = isSurpriseVersion ? "valentina-sorpresa-a4.pdf" : "regalo-valentina-a4.pdf"
+let htmlURL = project.appendingPathComponent(templateName)
 let qrURL = project.appendingPathComponent("assets/images/gift-qr.png")
-let pdfURL = project.appendingPathComponent("regalo-valentina-a4.pdf")
+let pdfURL = project.appendingPathComponent(outputName)
 
 guard FileManager.default.fileExists(atPath: htmlURL.path) else {
     fail("No se encuentra print.html. Ejecuta el comando desde la carpeta del proyecto.")

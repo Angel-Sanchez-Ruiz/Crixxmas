@@ -1,0 +1,196 @@
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+:root {
+  color-scheme: light;
+  --ink: #241a24;
+  --plum: #342236;
+  --wine: #6f394e;
+  --paper: #f8f3e9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+}
+
+.sheet {
+  position: relative;
+  display: flex;
+  width: 210mm;
+  height: 297mm;
+  flex-direction: column;
+  align-items: center;
+  padding: 21mm 19mm 16mm;
+  overflow: hidden;
+  background: var(--paper);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.sheet__background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.sheet > :not(.sheet__background) {
+  position: relative;
+  z-index: 1;
+}
+
+.note-header {
+  width: 100%;
+  text-align: center;
+}
+
+.note-header > p {
+  margin: 0 0 7mm;
+  color: var(--wine);
+  font-size: 8pt;
+  font-weight: 700;
+  letter-spacing: 2.4pt;
+  text-transform: uppercase;
+}
+
+.note-header h1 {
+  margin: 0;
+  color: var(--plum);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 36pt;
+  font-weight: 400;
+  letter-spacing: -1.2pt;
+  line-height: 1.06;
+}
+
+.note-header > span {
+  display: block;
+  margin-top: 5mm;
+  color: #756a6a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13pt;
+  font-style: italic;
+}
+
+.note-photo {
+  width: 82mm;
+  margin: 13mm 0 0;
+  padding: 2.4mm 2.4mm 3mm;
+  background: #fffdf7;
+  box-shadow: 0 12px 40px rgba(39, 28, 36, 0.13);
+  transform: rotate(-1.5deg);
+}
+
+.note-photo img {
+  display: block;
+  width: 100%;
+  height: 103mm;
+  object-fit: cover;
+  object-position: center 43%;
+}
+
+.note-photo figcaption {
+  padding-top: 2.5mm;
+  color: #756a6a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 9pt;
+  text-align: center;
+}
+
+.note-footer {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 9mm;
+  border-top: 0.35mm solid rgba(111, 57, 78, 0.25);
+}
+
+.note-footer > div:first-child {
+  color: var(--wine);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19pt;
+  line-height: 1.35;
+}
+
+.note-footer p {
+  margin: 0 0 5mm;
+}
+
+.note-footer > div:first-child span {
+  color: #756a6a;
+  font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  font-size: 8pt;
+  letter-spacing: 0.8pt;
+}
+
+.qr-slot {
+  display: grid;
+  width: 45mm;
+  height: 45mm;
+  place-items: center;
+  padding: 2.5mm;
+  border: 0.5mm dashed rgba(111, 57, 78, 0.55);
+  color: var(--wine);
+  text-align: center;
+}
+
+.qr-slot img {
+  display: none;
+  width: 37mm;
+  height: 37mm;
+}
+
+.sheet.ready-to-print .qr-slot img {
+  display: block;
+}
+
+.sheet.ready-to-print .qr-slot span,
+.sheet.ready-to-print .draft-note {
+  display: none;
+}
+
+.qr-slot span {
+  font-size: 7pt;
+  line-height: 1.45;
+}
+
+.draft-note {
+  margin: 4mm 0 0;
+  color: #897e7d;
+  font-size: 6.5pt;
+  text-align: right;
+}
+
+@media screen {
+  body {
+    display: grid;
+    min-height: 100vh;
+    place-items: center;
+    padding: 24px;
+  }
+
+  .sheet {
+    box-shadow: 0 12px 50px rgba(36, 26, 36, 0.2);
+  }
+}
+
+@media print {
+  .sheet {
+    background-color: var(--paper);
+    box-shadow: none;
+  }
+}

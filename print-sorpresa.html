@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Para Valentina · Una nota</title>
+    <link rel="stylesheet" href="print-sorpresa.css">
+    <script src="print.js" defer></script>
+  </head>
+  <body>
+    <main class="sheet">
+      <svg class="sheet__background" viewBox="0 0 210 297" preserveAspectRatio="none" aria-hidden="true">
+        <rect width="210" height="297" fill="#f8f3e9"></rect>
+        <circle cx="203" cy="8" r="44" fill="#c7a46a" opacity="0.13"></circle>
+        <circle cx="8" cy="289" r="35" fill="#6f394e" opacity="0.06"></circle>
+      </svg>
+
+      <header class="note-header">
+        <p>Para Valentina</p>
+        <h1>Hay algo que<br>quiero compartir contigo.</h1>
+        <span>El resto te lo cuento aquí.</span>
+      </header>
+
+      <figure class="note-photo">
+        <img src="assets/images/valentina-01.jpg" alt="Un recuerdo juntos">
+        <figcaption>Siempre es mejor cuando estamos juntos.</figcaption>
+      </figure>
+
+      <footer class="note-footer">
+        <div>
+          <p>Escanea el código<br>para descubrirlo.</p>
+          <span>Con cariño, A</span>
+        </div>
+        <div class="qr-slot" aria-label="Código QR para descubrir el mensaje">
+          <img id="gift-qr" src="assets/images/gift-qr.png" alt="Código QR para abrir la página">
+          <span>Escanéame<br>para descubrirlo</span>
+        </div>
+      </footer>
+      <p class="draft-note">El código QR se añadirá al generar el PDF.</p>
+    </main>
+  </body>
+</html>
