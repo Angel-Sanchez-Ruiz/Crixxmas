@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#211827">
+    <meta
+      name="description"
+      content="Dos planes para Valentina: una cena omakase en Santoku La Barra y Candlelight: El Señor de los Anillos."
+    >
+    <title>Para Valentina, con cariño</title>
+    <link rel="preload" as="image" href="assets/images/valentina-01.jpg">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="cover">
+      <div class="cover__photo" aria-hidden="true"></div>
+      <div class="cover__shade" aria-hidden="true"></div>
+      <div class="cover__content">
+        <p class="eyebrow">Una sorpresa de Navidad</p>
+        <h1>Valentina,<br>esto es para ti.</h1>
+        <p class="cover__intro">
+          Este año quería regalarte algo que no cupiera en una caja:
+          dos días para compartir, descubrir y recordar.
+        </p>
+        <button class="reveal-button" id="reveal-gift" type="button" aria-controls="gift" aria-expanded="false">
+          Abrir tu regalo <span aria-hidden="true">↓</span>
+        </button>
+        <p class="cover__note">22 y 23 de enero · Madrid</p>
+      </div>
+      <span class="cover__seal" aria-hidden="true">V</span>
+    </header>
+
+    <main class="gift" id="gift">
+      <section class="intro section-wrap">
+        <p class="eyebrow eyebrow--dark">Dos citas. Una historia.</p>
+        <h2>Un plan para saborear.<br>Otro para soñar.</h2>
+        <p class="intro__copy">
+          Guarda estas fechas, cariño. He preparado una escapada de dos días
+          para disfrutarla juntos, sin prisas.
+        </p>
+        <div class="date-ribbon" aria-label="22 y 23 de enero de 2027">
+          <span>Viernes <b>22</b> enero</span>
+          <i aria-hidden="true"></i>
+          <span>Sábado <b>23</b> enero</span>
+        </div>
+      </section>
+
+      <section class="experience experience--santoku section-wrap" aria-labelledby="santoku-title">
+        <div class="experience__copy">
+          <p class="eyebrow eyebrow--dark">Primera parada · viernes, 22 de enero</p>
+          <h2 id="santoku-title">Una barra.<br>Seis pases sorpresa.</h2>
+          <p>
+            Nos espera <strong>Santoku La Barra</strong>: omakase japonés
+            alrededor del chef, que presenta cada plato mientras lo prepara.
+            He elegido el <strong>Menú Maridaje Santoku</strong> para los dos.
+          </p>
+          <ul class="detail-list">
+            <li><span>Hora</span><strong>15:30</strong></li>
+            <li><span>Incluye</span><strong>6 pases de temporada + maridaje</strong></li>
+            <li><span>Duración</span><strong>Alrededor de 60 minutos</strong></li>
+            <li><span>Dirección</span><strong>Calle de Lope de Rueda, 16 · Madrid</strong></li>
+          </ul>
+          <p class="small-note">
+            El menú cambia con la temporada: los platos son sorpresa y se
+            descubren allí, pase a pase.
+          </p>
+          <a
+            class="text-link"
+            href="https://maps.google.com/?q=Santoku+La+Barra+Calle+de+Lope+de+Rueda+16+Madrid"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Ver cómo llegar <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="experience__visual experience__visual--restaurant">
+          <img
+            class="restaurant-main"
+            src="assets/images/santoku-barra.webp"
+            alt="La barra de Santoku, con las sillas preparadas para el menú omakase"
+          >
+          <figure class="dish-card dish-card--one">
+            <img src="assets/images/santoku-nigiri.webp" alt="Nigiri de atún preparado en la barra">
+            <figcaption>Hecho al momento, delante de nosotros.</figcaption>
+          </figure>
+          <figure class="dish-card dish-card--two">
+            <img src="assets/images/santoku-anguila.webp" alt="Anguila a la brasa en la cocina de Santoku">
+            <figcaption>Un pequeño adelanto de la cocina.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="memory-strip section-wrap" aria-label="Un recuerdo juntos">
+        <div class="memory-strip__photo">
+          <img
+            src="assets/images/valentina-02.jpg"
+            alt="Valentina y Ángel compartiendo un momento tranquilo en casa"
+            loading="lazy"
+          >
+        </div>
+        <p>Mi parte favorita de cualquier plan<br><em>siempre es vivirlo contigo.</em></p>
+      </section>
+
+      <section class="experience experience--candlelight section-wrap" aria-labelledby="candlelight-title">
+        <div class="experience__visual experience__visual--concert">
+          <img
+            class="concert-main"
+            src="assets/images/lotr-candlelight.jpg"
+            alt="Imagen promocional del concierto: el Anillo Único de El Señor de los Anillos"
+            loading="lazy"
+          >
+          <figure class="candle-card">
+            <img
+              src="assets/images/candlelight-ambiente.jpg"
+              alt="Velas encendidas que evocan el ambiente de un concierto Candlelight"
+              loading="lazy"
+            >
+            <figcaption>Una noche a la luz de las velas.</figcaption>
+          </figure>
+        </div>
+        <div class="experience__copy">
+          <p class="eyebrow eyebrow--dark">Segunda parada · sábado, 23 de enero</p>
+          <h2 id="candlelight-title">La Tierra Media<br>bajo mil velas.</h2>
+          <p>
+            Al día siguiente, las melodías de <strong>El Señor de los Anillos</strong>
+            cobran vida en un concierto Candlelight. Un cuarteto de cuerda,
+            la música de las tres películas y una sala iluminada por velas.
+          </p>
+          <ul class="detail-list">
+            <li><span>Hora</span><strong>17:00</strong></li>
+            <li><span>Duración</span><strong>60 minutos</strong></li>
+            <li><span>Entradas</span><strong>Zona A · dos plazas</strong></li>
+            <li><span>Dirección</span><strong>Calle de Alcalá, 42 · Madrid</strong></li>
+          </ul>
+          <p class="arrival-note">
+            <span class="arrival-note__time">16:15</span>
+            <span><strong>Nos vemos con tiempo.</strong> La entrada recomienda llegar 45 minutos antes; una vez empezado el concierto, no se permite el acceso.</span>
+          </p>
+          <a
+            class="text-link"
+            href="https://maps.google.com/?q=C%C3%ADrculo+de+Bellas+Artes+Calle+de+Alcal%C3%A1+42+Madrid"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Ver cómo llegar <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="last-word">
+        <div class="last-word__photo" aria-hidden="true"></div>
+        <div class="last-word__content">
+          <p class="eyebrow">Mi regalo favorito</p>
+          <h2>Es tenerte<br>a mi lado.</h2>
+          <p>Feliz Navidad, Valentina.<br>Te quiero.</p>
+          <span class="last-word__signature" aria-hidden="true">A</span>
+        </div>
+      </section>
+
+      <footer class="credits section-wrap">
+        <p>Con cariño, para Valentina · Madrid · Enero 2027</p>
+        <div class="credits__links">
+          <a href="https://san-toku.com/la-barra/" target="_blank" rel="noopener noreferrer">Santoku La Barra</a>
+          <a href="https://feverup.com/m/826471" target="_blank" rel="noopener noreferrer">Candlelight · El Señor de los Anillos</a>
+        </div>
+        <p class="credits__note">Fotografías personales y material oficial de Santoku y Fever.</p>
+      </footer>
+    </main>
+  </body>
+</html>
