@@ -270,6 +270,43 @@ a:focus-visible {
   color: var(--muted);
 }
 
+.menu-details {
+  margin-block: 22px 16px;
+  padding: 20px;
+  border-left: 2px solid var(--gold);
+  background: #f0e9dd;
+}
+
+.menu-details h3 {
+  margin: 0 0 18px;
+  color: var(--plum);
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+.menu-details__group + .menu-details__group {
+  margin-top: 18px;
+}
+
+.menu-details h4 {
+  margin: 0 0 8px;
+  color: var(--wine);
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.menu-details ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 18px;
+  color: #554b4f;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
 .small-note {
   margin: 16px 0 18px;
   color: var(--muted);
